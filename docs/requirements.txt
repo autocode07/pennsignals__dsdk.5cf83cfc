@@ -1,0 +1,2 @@
+sphinx-py3doc-enhanced-theme
+sphinx>=1.3
